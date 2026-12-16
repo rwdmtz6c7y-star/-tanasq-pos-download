@@ -1,0 +1,11 @@
+{
+  "name": "Tanasq-POS-Setup.exe",
+  "version": "1.0.1",
+  "size": 110273539,
+  "sha256": "d20e9e27891c04daaf968db7846150a2a9d5e7477ff66c1ccaffd98ddd9a3b2a",
+  "parts": [
+    "Tanasq-POS-Setup.exe.part0",
+    "Tanasq-POS-Setup.exe.part1",
+    "Tanasq-POS-Setup.exe.part2"
+  ]
+}
